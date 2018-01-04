@@ -32,7 +32,8 @@ The **response_type** has a value **code** which indicates a **grant type**. The
 
 The redirect uri is the endpoint in our application which will handle the response of the above request.
 
-**SCOPE** specifies what we want to access. In the below example, we want to access email. Likewise, there are many other scopes listed [here](https://developers.google.com/identity/protocols/googlescopes) for google.
+**SCOPE** specifies what we want to access. In the below example, we want to access email. Likewise, there are many other scopes listed [here](https://developers.google.com/identity/protocols/googlescopes) for google. It should be noted that we need to give those scope which we want to access using Access Token later. Giving one scope and trying to accessing other information will lead to “insufficientPermissions” error.
+
 Eg.
 https://accounts.google.com/o/oauth2/v2/auth?response_type=code&client_id=1066817426142-41pk11rn01ed3tnaofsriq74pkfciqdc.apps.googleusercontent.com&redirect_uri=http://localhost:3000/oauth2callback&scope=https://www.googleapis.com/auth/userinfo.email
 
